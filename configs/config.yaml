@@ -1,0 +1,78 @@
+# Configuration Globale LeafDoc
+
+project:
+  name: "LeafDoc - Plant Disease Classification"
+  version: "1.0.0"
+  random_seed: 42
+
+dataset:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  train_split: 0.70
+  val_split: 0.15
+  test_split: 0.15
+  image_size: [224, 224]
+  channels: 3
+  direct_download_url: "https://github.com/spMohanty/PlantVillage-Dataset/archive/refs/heads/master.zip"
+  target_crops:
+    - "Tomato"
+    - "Potato"
+    - "Grape"
+  target_classes:
+    - "Tomato___healthy"
+    - "Tomato___Bacterial_spot"
+    - "Tomato___Early_blight"
+    - "Tomato___Late_blight"
+    - "Tomato___Leaf_Mold"
+    - "Tomato___Septoria_leaf_spot"
+    - "Tomato___Spider_mites_Two_spotted_spider_mite"
+    - "Tomato___Target_Spot"
+    - "Tomato___Tomato_Yellow_Leaf_Curl_Virus"
+    - "Tomato___Tomato_mosaic_virus"
+    - "Potato___healthy"
+    - "Potato___Early_blight"
+    - "Potato___Late_blight"
+    - "Grape___healthy"
+    - "Grape___Black_rot"
+    - "Grape___Esca_(Black_Measles)"
+    - "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)"
+
+data_augmentation:
+  rotation_factor: 0.15          # ~54 degrés max (rotation aléatoire)
+  zoom_height_factor: 0.15       # Zoom aléatoire
+  zoom_width_factor: 0.15
+  horizontal_flip: true
+  vertical_flip: true
+  brightness_factor: 0.15        # Variations d'exposition
+  contrast_factor: 0.15          # Variations de contraste
+
+model:
+  backbone: "MobileNetV2"        # Options: MobileNetV2, EfficientNetB0
+  weights: "imagenet"
+  pooling: "avg"
+  dense_units: 256
+  dropout_rate: 0.3
+  l2_reg: 0.0001
+  save_path: "models_weights/leaf_disease_model.keras"
+  classes_path: "models_weights/class_indices.json"
+
+training:
+  batch_size: 32
+  warmup_epochs: 8
+  warmup_lr: 0.001
+  fine_tune_epochs: 12
+  fine_tune_lr: 0.00001
+  fine_tune_at_layer: 100        # Dégel des couches supérieures à l'indice 100
+  early_stopping_patience: 4
+  reduce_lr_patience: 2
+  reduce_lr_factor: 0.5
+  min_lr: 0.000001
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: true
+
+frontend:
+  api_base_url: "http://localhost:8000"
+

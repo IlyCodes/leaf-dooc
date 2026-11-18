@@ -1,0 +1,365 @@
+{
+  "Tomato___healthy": {
+    "culture": "Tomate",
+    "statut": "Saine",
+    "nom_francais": "Feuille de Tomate saine",
+    "nom_scientifique": "Solanum lycopersicum",
+    "type_agent": "Aucun",
+    "gravite": "Nulle",
+    "symptomes": "Feuillage d'un vert franc et uniforme, absence de taches, de nécroses, de déformations ou de flétrissement.",
+    "conditions_favorables": "Plante saine dans un environnement équilibré.",
+    "traitements_preventifs": [
+      "Maintenir un espacement adéquat entre les plants pour assurer une bonne aération.",
+      "Arroser au pied sans mouiller le feuillage.",
+      "Pratiquer un paillage au sol pour limiter les éclaboussures de terre."
+    ],
+    "traitements_biologiques": [
+      "Application de purin d'ortie ou de prêle en stimulant d'immunité naturelle."
+    ],
+    "traitements_conventionnels": [
+      "Aucun traitement requis. Maintenir une fertilisation N-P-K équilibrée."
+    ]
+  },
+  "Tomato___Bacterial_spot": {
+    "culture": "Tomate",
+    "statut": "Malade",
+    "nom_francais": "Gale bactérienne de la tomate",
+    "nom_scientifique": "Xanthomonas vesicatoria / campestris",
+    "type_agent": "Bactérie",
+    "gravite": "Élevée",
+    "symptomes": "Petites taches circulaires brunes à noires d'aspect huileux, entourées d'un halo jaune. Les centres peuvent se dessécher et former des trous de grenaille.",
+    "conditions_favorables": "Temps chaud et humide (25-30°C) avec fortes pluies ou arrosage par aspersion.",
+    "traitements_preventifs": [
+      "Utiliser des semences certifiées saines et désinfectées.",
+      "Rotation des cultures d'au moins 2 à 3 ans sans solanacées.",
+      "Désinfecter les tuteurs et le matériel de taille."
+    ],
+    "traitements_biologiques": [
+      "Pulvérisations de cuivre (hydroxyde de cuivre à faible dose) à titre préventif.",
+      "Application de souches de Bacillus subtilis."
+    ],
+    "traitements_conventionnels": [
+      "Fongicides/bactéricides cupriques homologués en cas de pression confirmée."
+    ]
+  },
+  "Tomato___Early_blight": {
+    "culture": "Tomate",
+    "statut": "Malade",
+    "nom_francais": "Alternariose (Brûlure précoce)",
+    "nom_scientifique": "Alternaria solani",
+    "type_agent": "Champignon",
+    "gravite": "Moyenne à Élevée",
+    "symptomes": "Taches foliaires brunes concentriques ressemblant à une cible (« target-board »), débutant sur les feuilles basses et provoquant un jaunissement périphérique puis la défoliation.",
+    "conditions_favorables": "Périodes alternées d'humidité élevée et de sécheresse avec températures de 20-28°C.",
+    "traitements_preventifs": [
+      "Supprimer les feuilles inférieures dès les premiers symptômes.",
+      "Éviter absolument d'arroser le feuillage.",
+      "Pailler le sol pour éviter que le champignon n'éclabousse depuis le sol."
+    ],
+    "traitements_biologiques": [
+      "Décoction de prêle (riche en silice).",
+      "Bouillie bordelaise ou oxychlorure de cuivre.",
+      "Bio-fongicides à base de Trichoderma harzianum."
+    ],
+    "traitements_conventionnels": [
+      "Traitements fongicides préventifs à base de difénoconazole ou d'azoxystrobine."
+    ]
+  },
+  "Tomato___Late_blight": {
+    "culture": "Tomate",
+    "statut": "Malade",
+    "nom_francais": "Mildiou de la tomate",
+    "nom_scientifique": "Phytophthora infestans",
+    "type_agent": "Oomycète",
+    "gravite": "Critique",
+    "symptomes": "Grandes taches huileuses verdâtres puis brunes et nécrotiques qui s'étendent rapidement. Un feutrage blanc-grisâtre duveteux apparaît au revers des feuilles par temps humide.",
+    "conditions_favorables": "Humidité relative supérieure à 90% et températures douces comprises entre 15 et 22°C.",
+    "traitements_preventifs": [
+      "Culture sous abri ventilé pour garder le feuillage sec.",
+      "Élagage régulier des gourmands pour faciliter la circulation de l'air.",
+      "Surveillance météorologique active des risques mildiou."
+    ],
+    "traitements_biologiques": [
+      "Bouillie bordelaise appliquée préventivement avant la pluie.",
+      "Bicarbonate de potassium mélangé à du savon noir.",
+      "Suppression et incinération immédiate de tout organe infecté."
+    ],
+    "traitements_conventionnels": [
+      "Fongicides pénétrants ou systémiques homologués (ex: cyazofamide, mandipropamide, métalaxyl)."
+    ]
+  },
+  "Tomato___Leaf_Mold": {
+    "culture": "Tomate",
+    "statut": "Malade",
+    "nom_francais": "Cladosporiose (Moisissure des feuilles)",
+    "nom_scientifique": "Passalora fulva (Cladosporium fulvum)",
+    "type_agent": "Champignon",
+    "gravite": "Moyenne",
+    "symptomes": "Taches vert pâle à jaunâtres sur la face supérieure des feuilles, recouvertes sur la face inférieure d'un feutrage velouté brun olive à violacé.",
+    "conditions_favorables": "Atmosphère confinée sous serre avec humidité > 85% et températures entre 20 et 25°C.",
+    "traitements_preventifs": [
+      "Aérer vigoureusement les serres et tunnels.",
+      "Augmenter l'espacement entre les rangs.",
+      "Choisir des variétés hybrides résistantes (gènes Cf)."
+    ],
+    "traitements_biologiques": [
+      "Pulvérisation de soufre mouillable ou purin de sauge.",
+      "Effeuillage des parties basses atteintes."
+    ],
+    "traitements_conventionnels": [
+      "Fongicides protecteurs à base de cuivre ou de soufre dès les premiers signes."
+    ]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "culture": "Tomate",
+    "statut": "Malade",
+    "nom_francais": "Septoriose de la tomate",
+    "nom_scientifique": "Septoria lycopersici",
+    "type_agent": "Champignon",
+    "gravite": "Moyenne à Élevée",
+    "symptomes": "Nombreuses petites taches circulaires (2-3 mm) à centre grisâtre à blanc, entourées d'une marge brun foncé ou noire avec de minuscules points noirs au centre (pycnides).",
+    "conditions_favorables": "Temps pluvieux prolongé et températures de 20 à 25°C.",
+    "traitements_preventifs": [
+      "Élimination stricte des débris végétaux après récolte.",
+      "Rotation des cultures d'au moins 3 ans.",
+      "Arrosage au goutte-à-goutte."
+    ],
+    "traitements_biologiques": [
+      "Traitement au cuivre dès l'apparition des taches sur les feuilles basales.",
+      "Purin de prêle régulier."
+    ],
+    "traitements_conventionnels": [
+      "Fongicides de contact homologués (chlorothalonil, mancozèbe selon réglementation locale)."
+    ]
+  },
+  "Tomato___Spider_mites_Two_spotted_spider_mite": {
+    "culture": "Tomate",
+    "statut": "Malade",
+    "nom_francais": "Tétranyque tisserand (Acariens jaunes)",
+    "nom_scientifique": "Tetranychus urticae",
+    "type_agent": "Acarien",
+    "gravite": "Élevée",
+    "symptomes": "Minuscules ponctuations jaunâtres ou blanchâtres sur le limbe, donnant un aspect décoloré et bronzé à la feuille. Présence de fines toiles soyeuses sous les feuilles.",
+    "conditions_favorables": "Climat chaud et très sec (> 28-30°C avec faible hygrométrie).",
+    "traitements_preventifs": [
+      "Maintenir une humidité suffisante en brumisant légèrement en serre.",
+      "Éliminer les mauvaises herbes hôtes à proximité."
+    ],
+    "traitements_biologiques": [
+      "Lâcher d'auxiliaires prédateurs (acariens prédateurs Phytoseiulus persimilis).",
+      "Savon noir dilué (1-2%) ou huile horticole végétale de colza / neem."
+    ],
+    "traitements_conventionnels": [
+      "Acaricides spécifiques homologués en cas d'infestation sévère."
+    ]
+  },
+  "Tomato___Target_Spot": {
+    "culture": "Tomate",
+    "statut": "Malade",
+    "nom_francais": "Taches cibles de la tomate",
+    "nom_scientifique": "Corynespora cassiicola",
+    "type_agent": "Champignon",
+    "gravite": "Moyenne",
+    "symptomes": "Petites lésions brunes nécrotiques bordées de jaune qui s'agrandissent en anneaux concentriques, souvent visibles sur toute la plante.",
+    "conditions_favorables": "Climat tropical ou subtropical humide avec températures optimales entre 20 et 28°C.",
+    "traitements_preventifs": [
+      "Gestion rigoureuse du feuillage pour réduire l'humidité interne.",
+      "Rotation des cultures avec des plantes non-hôtes."
+    ],
+    "traitements_biologiques": [
+      "Traitements au cuivre et bio-fongicides à base de Bacillus subtilis."
+    ],
+    "traitements_conventionnels": [
+      "Fongicides triazoles ou strobilurines homologués."
+    ]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "culture": "Tomate",
+    "statut": "Malade",
+    "nom_francais": "Virus de l'enroulement jaune des feuilles (TYLCV)",
+    "nom_scientifique": "Tomato yellow leaf curl virus (Begomovirus)",
+    "type_agent": "Virus",
+    "gravite": "Critique",
+    "symptomes": "Rabougrissement important du plant, enroulement des feuilles vers le haut, jaunissement internervaire marqué (chlorose) et avortement des fleurs.",
+    "conditions_favorables": "Prolifération du vecteur de transmission : l'aleurode (mouche blanche Bemisia tabaci).",
+    "traitements_preventifs": [
+      "Pose de filets insect-proof (mailles très fines < 0.4 mm) sous serre.",
+      "Utilisation de variétés tolérantes/résistantes au TYLCV.",
+      "Pièges englués jaunes pour surveiller les mouches blanches."
+    ],
+    "traitements_biologiques": [
+      "Contrôle biologique de l'aleurode par prédateurs (Macrolophus pygmaeus) ou parasitoïdes (Encarsia formosa).",
+      "Élimination et destruction immédiate des plants virés."
+    ],
+    "traitements_conventionnels": [
+      "Aucun traitement chimique curatif contre les virus. Lutte dirigée exclusivement contre le vecteur aleurode."
+    ]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "culture": "Tomate",
+    "statut": "Malade",
+    "nom_francais": "Virus de la mosaïque de la tomate (ToMV)",
+    "nom_scientifique": "Tomato mosaic tobamovirus",
+    "type_agent": "Virus",
+    "gravite": "Élevée",
+    "symptomes": "Mosaïque foliaire vert clair et vert foncé, déformation et cloquage des folioles, réduction de la taille des feuilles prenant parfois un aspect 'filiforme'.",
+    "conditions_favorables": "Transmission mécanique très facile (contact manuel, outils de taille, contact entre plants).",
+    "traitements_preventifs": [
+      "Désinfection rigoureuse des mains et outils au phosphate trisodique ou eau de Javel diluée.",
+      "Ne pas fumer ou manipuler de tabac avant d'entrer en serre (risque de transmission croisée TMV).",
+      "Variétés résistantes certifiées."
+    ],
+    "traitements_biologiques": [
+      "Arrachage et destruction par le feu des plants infectés dès identification."
+    ],
+    "traitements_conventionnels": [
+      "Aucun produit phytosanitaire efficace contre le virus. Prévention et prophylaxie strictes."
+    ]
+  },
+  "Potato___healthy": {
+    "culture": "Pomme de terre",
+    "statut": "Saine",
+    "nom_francais": "Feuille de Pomme de terre saine",
+    "nom_scientifique": "Solanum tuberosum",
+    "type_agent": "Aucun",
+    "gravite": "Nulle",
+    "symptomes": "Feuilles composées d'un vert intense et brillant, absence de taches, de pustules ou de déformations.",
+    "conditions_favorables": "Sol meuble, aéré, bien drainé et fertilisation équilibrée.",
+    "traitements_preventifs": [
+      "Buttage régulier des rangs pour protéger les tubercules de la lumière et des spores.",
+      "Rotation culturale de 4 ans minimum sans autres solanacées."
+    ],
+    "traitements_biologiques": [
+      "Pulvérisations de purins végétaux (consoude, ortie) pour renforcer la cuticule foliaire."
+    ],
+    "traitements_conventionnels": [
+      "Surveillance sanitaire continue sans traitement curatif."
+    ]
+  },
+  "Potato___Early_blight": {
+    "culture": "Pomme de terre",
+    "statut": "Malade",
+    "nom_francais": "Alternariose de la pomme de terre",
+    "nom_scientifique": "Alternaria solani / Alternaria alternata",
+    "type_agent": "Champignon",
+    "gravite": "Moyenne à Élevée",
+    "symptomes": "Taches brunes délimitées par les nervures avec anneaux concentriques distincts. Jaunissement généralisé autour des taches puis dessèchement des feuilles.",
+    "conditions_favorables": "Stress hydrique ou thermique, alternance de périodes humides et sèches au-dessus de 22°C.",
+    "traitements_preventifs": [
+      "Planter des tubercules indemnes de semence certifiée.",
+      "Maintenir une fertilisation azotée optimale (le manque d'azote affaiblit la plante et favorise la maladie)."
+    ],
+    "traitements_biologiques": [
+      "Traitements au cuivre préventifs.",
+      "Purin de prêle combiné à du soufre mouillable."
+    ],
+    "traitements_conventionnels": [
+      "Fongicides homologués anti-alternaria (boscalid, pyraclostrobine, difénoconazole)."
+    ]
+  },
+  "Potato___Late_blight": {
+    "culture": "Pomme de terre",
+    "statut": "Malade",
+    "nom_francais": "Mildiou de la pomme de terre",
+    "nom_scientifique": "Phytophthora infestans",
+    "type_agent": "Oomycète",
+    "gravite": "Critique",
+    "symptomes": "Taches brun foncé décolorées d'aspect aqueux sur le limbe et les pétioles, avec formation d'une moisissure blanche sur la face inférieure par forte humidité. Décomposition rapide du feuillage.",
+    "conditions_favorables": "Périodes humides (pluies ou brouillards continus) avec des températures modérées (15-20°C).",
+    "traitements_preventifs": [
+      "Destruction des tas de déchets de pommes de terre (foyers primaires d'infection).",
+      "Choix de variétés à bonne résistance foliaire.",
+      "Broyage et évacuation rapide des fanes avant la récolte."
+    ],
+    "traitements_biologiques": [
+      "Traitements répétés à base de sels de cuivre avant tout épisode pluvieux annoncé.",
+      "Bicarbonate de potassium."
+    ],
+    "traitements_conventionnels": [
+      "Programmes fongicides cadencés selon les modèles prévisionnels (milsol/mileos) associant matières actives de contact et pénétrantes."
+    ]
+  },
+  "Grape___healthy": {
+    "culture": "Vigne",
+    "statut": "Saine",
+    "nom_francais": "Feuille de Vigne saine",
+    "nom_scientifique": "Vitis vinifera",
+    "type_agent": "Aucun",
+    "gravite": "Nulle",
+    "symptomes": "Feuillage vert vif, régulier, dépourvu de taches décolorées, de nécroses marginales ou de déformations.",
+    "conditions_favorables": "Vignoble bien drainé, effeuillage raisonné pour maximiser l'ensoleillement.",
+    "traitements_preventifs": [
+      "Épamprage soigné pour limiter la végétation dense près du sol.",
+      "Palissage soigné assurant une ventilation optimale du rang."
+    ],
+    "traitements_biologiques": [
+      "Préparations biodynamiques ou tisanes de prêle en soutien de vigueur."
+    ],
+    "traitements_conventionnels": [
+      "Aucun traitement phytosanitaire curatif requis."
+    ]
+  },
+  "Grape___Black_rot": {
+    "culture": "Vigne",
+    "statut": "Malade",
+    "nom_francais": "Pourriture noire de la vigne (Black rot)",
+    "nom_scientifique": "Guignardia bidwellii (Phyllosticta ampelicida)",
+    "type_agent": "Champignon",
+    "gravite": "Élevée",
+    "symptomes": "Taches circulaires nettes de couleur beige à ocre bordées d'un liseré brun-noir sur les feuilles, parsemées de petites pustules noires proéminentes (pycnides). Entraîne le dessèchement total des baies.",
+    "conditions_favorables": "Printemps doux et très pluvieux (pluie continue et températures de 15 à 25°C).",
+    "traitements_preventifs": [
+      "Élimination des grappes momifiées restées sur le cep lors de la taille d'hiver.",
+      "Enherbement maîtrisé pour diminuer l'humidité sous le rang."
+    ],
+    "traitements_biologiques": [
+      "Traitements au cuivre et au soufre appliqués conjointement dès le stade débourrement/feuilles étalées."
+    ],
+    "traitements_conventionnels": [
+      "Fongicides spécialisés (ex: myclobutanil, azoxystrobine) positionnés dès les premières pluies de contamination."
+    ]
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "culture": "Vigne",
+    "statut": "Malade",
+    "nom_francais": "Esca de la vigne (Maladie du bois)",
+    "nom_scientifique": "Complexe fongique (Phaeoacremonium minimum, Fomitiporia mediterranea)",
+    "type_agent": "Champignon (Complexe)",
+    "gravite": "Critique",
+    "symptomes": "Feuilles présentant des décolorations internervaires caractéristiques en 'rayures de tigre' (jaunes pour cépages blancs, rouges pour cépages noirs) avec nécrose centrale. Forme apoplectique avec dessèchement foudroyant du cep en été.",
+    "conditions_favorables": "Blessures de taille, vignes âgées, stress hydrique brutal succédant à un temps chaud.",
+    "traitements_preventifs": [
+      "Taille douce dite respectueuse des flux de sève (Poussard).",
+      "Protection immédiate des plaies de taille importantes avec un mastic cicatrisant ou un produit à base de Trichoderma.",
+      "Désinfection systématique des sécateurs entre chaque souche."
+    ],
+    "traitements_biologiques": [
+      "Inoculation préventive des plaies de taille avec Trichoderma atroviride.",
+      "Curetage du bois nécrosé (amadou) sur les ceps atteints ou regreppage."
+    ],
+    "traitements_conventionnels": [
+      "Aucun produit chimique homologué à action systémique curative disponible (l'arsénite de sodium étant strictement interdit)."
+    ]
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "culture": "Vigne",
+    "statut": "Malade",
+    "nom_francais": "Roussissure / Maladie de l'Isariopsis",
+    "nom_scientifique": "Pseudocercospora cladosporioides (Isariopsis clavispora)",
+    "type_agent": "Champignon",
+    "gravite": "Moyenne",
+    "symptomes": "Taches irrégulières brun foncé à rougeâtres sans bordure nette, coalescentes en fin de saison et provoquant une chute prématurée des feuilles.",
+    "conditions_favorables": "Arrière-saison humide et chaude, particulièrement sur cépages sensibles en fin de cycle végétatif.",
+    "traitements_preventifs": [
+      "Effeuillage raisonné de la zone des grappes pour favoriser l'évaporation de la rosée.",
+      "Aération du feuillage."
+    ],
+    "traitements_biologiques": [
+      "Traitements au cuivre et au soufre mouillable lors des passages anti-oïdium/mildiou."
+    ],
+    "traitements_conventionnels": [
+      "Les programmes de protection estivale contre le mildiou et l'oïdium contrôlent généralement l'Isariopsis."
+    ]
+  }
+}
+

@@ -1,0 +1,33 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Keras & Deep Learning weights / caches
+.keras/
+*.h5
+models_weights/*.keras
+!models_weights/.gitkeep
+
+# Dataset & large raw downloads
+data/raw/*.zip
+data/raw/extracted_target/
+data/processed/train/
+data/processed/val/
+data/processed/test/
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Logs & temp
+*.log
+.DS_Store
+Thumbs.db
+
